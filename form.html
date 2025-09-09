@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My form</title>
+    <style>
+      body {
+        background-color: rgb(183, 183, 168);
+      }
+      h1 {
+        text-align: center;
+        color: blue;
+      }
+      .heading {
+        color: rgb(131, 2, 251);
+      }
+      input{
+        padding: 10px 12px;
+        margin: 6px 0;
+        border: 1px solid green;
+        outline: none;
+        border-radius: 10px;
+      }
+      div{
+        border: 5px solid red;
+        padding: 20px;
+        margin: 20px;
+      }
+      button{
+        padding: 12px 32px;
+        border: none;
+        background-color: green;
+        color: white;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="heading">This is my form</h1>
+    <h1>This is my form</h1>
+    <h1 class="heading">This is my form</h1>
+    <h1>This is my form</h1>
+    <h1 class="heading">This is my form</h1>
+
+    <div>
+        <h2>Box model</h2>
+    </div>
+
+    <form action="">
+      <label for="name">Name: </label>
+      <input type="text" name="name" id="name" placeholder="Name.." /><br>
+      <label for="phone">Phone: </label>
+      <input type="number" name="phone" id="phone" placeholder="Phone.." /><br>
+      <label for="email">Email: </label>
+      <input type="email" name="email" id="email" placeholder="Email.."><br>
+      <label for="pass">Password: </label>
+      <input type="password" name="pass" id="pass" placeholder="Pass.."><br>
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
